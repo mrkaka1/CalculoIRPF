@@ -1,0 +1,14 @@
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\bin\Debug\net10.0\CalculoIRPF.exe
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\bin\Debug\net10.0\CalculoIRPF.deps.json
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\bin\Debug\net10.0\CalculoIRPF.runtimeconfig.json
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\bin\Debug\net10.0\CalculoIRPF.dll
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\bin\Debug\net10.0\CalculoIRPF.pdb
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\CalculoIRPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\CalculoIRPF.AssemblyInfoInputs.cache
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\CalculoIRPF.AssemblyInfo.cs
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\CalculoIRPF.csproj.CoreCompileInputs.cache
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\CalculoIRPF.dll
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\refint\CalculoIRPF.dll
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\CalculoIRPF.pdb
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\CalculoIRPF.genruntimeconfig.cache
+C:\Users\daluz\source\repos\CalculoIRPF\CalculoIRPF\obj\Debug\net10.0\ref\CalculoIRPF.dll
